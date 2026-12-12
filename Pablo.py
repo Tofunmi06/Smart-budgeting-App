@@ -50,7 +50,7 @@ if st.button('Budget for me'):
 
 
 elif st.button("Leave my money"):
-    st.error("Okay Greedy fool!")
+    st.error("Do Better")
 
 st.divider()
-st.caption('Created by Tofunmi! Inspired by Leke & Jummy')
+st.caption('Created by Tofunmi! Inspired by Jummy')
